@@ -600,8 +600,8 @@ namespace ExcelOxu
     "Skarvis",
     "Bebinorm", "Eribenz", "Flurapid", "Kolonat-TF", "Misopreks", "Vitanur",
     "Meronat TF 1 000", "Meronat TF 500","Dermizol-G","Vifemma","Doklopid","Doclopid","Berap","Betril","Bestok","Prekor","Precor",
-    "Dezor Plus","inoks","ialuresp iher","Desnaler","AmpaMet 12,5/1000","AmpaMet 12,5/500","GliZiyaMet 50/1000","GliZiyaMet 50/500","Ampamet 12.5mq+1000mq","Ampamet 12.5mq+500mq","Qliziyamet 50mq+1000mq","Qliziyamet 50mq+500mq"
-
+    "Dezor Plus","inoks","ialuresp iher","Desnaler","AmpaMet 12,5/1000","AmpaMet 12,5/500","GliZiyaMet 50/1000","GliZiyaMet 50/500","Ampamet 12.5mq+1000mq","Ampamet 12.5mq+500mq","Qliziyamet 50mq+1000mq","Qliziyamet 50mq+500mq",
+    "Eksval-A 10/160mq","Eksval-A 5/160mq","Solareks Vitamin D3"
 };
             string[] possibleCities = new[]
             {
@@ -825,7 +825,7 @@ namespace ExcelOxu
             {
                 Filter = "Excel Dosyası (*.xlsx)|*.xlsx",
                 Title = "Nəticəni Excel olaraq Yadda Saxla",
-                FileName = "SedefSatish_Hesabati_" + DateTime.Now.ToString("yyyyMMdd_HHmmss") + ".xlsx"
+                FileName = "SedefRegionSatish_Hesabati_" + DateTime.Now.ToString("yyyyMMdd_HHmmss") + ".xlsx"
             })
             {
                 if (sfd.ShowDialog() == DialogResult.OK)
@@ -1649,7 +1649,7 @@ namespace ExcelOxu
                 "ampula", "məhlul", "gel", "tabletka", "şampun", "kapsul", "aerozol", "damcı", "sprey", "krem"
             };
             string[] possibleMedicines = new[]
-{"Ditrevit-T","Ditrevit T","Ditrevit", "Karnovis","Gefleks","Elaksa Piko","Diaston-B12","Diaston B12","Diaston","Ialuresp Iper",
+        {"Ditrevit-T","Ditrevit T","Ditrevit", "Karnovis","Gefleks","Elaksa Piko","Diaston-B12","Diaston B12","Diaston","Ialuresp Iper",
     "Aeromaks", "Aerovin", "Aksomed", "Aqneteks Forte", "Arovaban", "Artron", "Artron A", "Buderen",
     "Dekspan", "Diafleks", "Difluvid", "Efilen", "Egeron", "Elafra", "Enurezin", "Epafor", "Estilak",
     "Flagimet", "Flaksidel", "Foligin-5", "Gera", "Hifes", "Ginestil Lavanda", "Ginestil",
@@ -1662,8 +1662,8 @@ namespace ExcelOxu
     "Skarvis",
     "Bebinorm", "Eribenz", "Flurapid", "Kolonat-TF", "Misopreks", "Vitanur",
     "Meronat TF 1 000", "Meronat TF 500","Dermizol-G","Vifemma","Doklopid","Doclopid","Berap","Betril","Bestok","Prekor","Precor",
-    "Dezor Plus","inoks","ialuresp iher","Desnaler","AmpaMet 12,5/1000","AmpaMet 12,5/500","GliZiyaMet 50/1000","GliZiyaMet 50/500","Ampamet 12.5mq+1000mq","Ampamet 12.5mq+500mq","Qliziyamet 50mq+1000mq","Qliziyamet 50mq+500mq"
-
+    "Dezor Plus","inoks","ialuresp iher","Desnaler","AmpaMet 12,5/1000","AmpaMet 12,5/500","GliZiyaMet 50/1000","GliZiyaMet 50/500","Ampamet 12.5mq+1000mq","Ampamet 12.5mq+500mq","Qliziyamet 50mq+1000mq","Qliziyamet 50mq+500mq",
+    "Eksval-A 10/160mq","Eksval-A 5/160mq","Solareks Vitamin D3"
 };
             string[] possibleCities = new[]
             {
@@ -1958,7 +1958,7 @@ namespace ExcelOxu
     "Bebinorm", "Eribenz", "Flurapid", "Kolonat-TF", "Misopreks", "Vitanur",
     "Meronat TF 500", "Meronat TF","DERMIZOL G","Vifemma","Doklopid","Doclopid","Berap","Betril","Bestok","Prekor","Precor",
     "AmpaMet 12,5/1000","AmpaMet 12,5/500","GliZiyaMet 50/1000","GliZiyaMet 50/500","Ampamet 12.5mq+1000mq","Ampamet 12.5mq+500mq","Qliziyamet 50mq+1000mq","Qliziyamet 50mq+500mq", "Dezor Plus","inoks","ialuresp iher","Desnaler",
-
+    "Ampamet 1000mg","Ampamet 500mg",
 };
             string[] possibleCities = new[]
             {
