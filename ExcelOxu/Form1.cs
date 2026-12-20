@@ -485,7 +485,7 @@ namespace ExcelOxu
                         })
                         .ToList();
 
-                    var uniqueDrugs = groupedData.Select(g => g.IlacAdi).Distinct().OrderBy(i => i).ToList();
+                    var uniqueDrugs = PreparatSirasi.Sirala(groupedData.Select(g => g.IlacAdi).Distinct());
                     var uniqueCities = groupedData.Select(g => g.Sehir).Distinct().OrderBy(s => s).ToList();
 
                     using var resultWb = new XLWorkbook();
@@ -799,11 +799,9 @@ namespace ExcelOxu
             foreach (var location in uniqueLocations)
                 pivotTable.Columns.Add(location, typeof(double));
 
-            var uniqueMeds = finalTable.AsEnumerable()
+            var uniqueMeds = PreparatSirasi.Sirala(finalTable.AsEnumerable()
                 .Select(r => r.Field<string>("Dərman adı"))
-                .Distinct()
-                .OrderBy(m => m)
-                .ToList();
+                .Distinct());
 
             foreach (var med in uniqueMeds)
             {
@@ -981,7 +979,7 @@ namespace ExcelOxu
                 newWs.Cell(1, i + 2).Value = allCities[i];
 
             int rowIndex = 2;
-            foreach (var mal in pivot.Keys.OrderBy(x => x))
+            foreach (var mal in PreparatSirasi.Sirala(pivot.Keys))
             {
                 newWs.Cell(rowIndex, 1).Value = mal;
 
@@ -1249,11 +1247,9 @@ namespace ExcelOxu
             foreach (var location in uniqueLocations)
                 pivotTable.Columns.Add(location, typeof(double));
 
-            var uniqueMeds = finalTable.AsEnumerable()
+            var uniqueMeds = PreparatSirasi.Sirala(finalTable.AsEnumerable()
                 .Select(r => r.Field<string>("Dərman adı"))
-                .Distinct()
-                .OrderBy(m => m)
-                .ToList();
+                .Distinct());
 
             foreach (var med in uniqueMeds)
             {
@@ -1440,7 +1436,7 @@ namespace ExcelOxu
                 newWs.Cell(1, i + 2).Value = allCities[i];
 
             int rowIndex = 2;
-            foreach (var mal in pivot.Keys.OrderBy(x => x))
+            foreach (var mal in PreparatSirasi.Sirala(pivot.Keys))
             {
                 newWs.Cell(rowIndex, 1).Value = mal;
 
@@ -1582,7 +1578,7 @@ namespace ExcelOxu
                 newWs.Cell(1, i + 2).Value = allCities[i];
 
             int rowIndex = 2;
-            foreach (var mal in pivot.Keys.OrderBy(x => x))
+            foreach (var mal in PreparatSirasi.Sirala(pivot.Keys))
             {
                 newWs.Cell(rowIndex, 1).Value = mal;
 
@@ -1840,11 +1836,9 @@ namespace ExcelOxu
             foreach (var location in uniqueLocations)
                 pivotTable.Columns.Add(location, typeof(double));
 
-            var uniqueMeds = finalTable.AsEnumerable()
+            var uniqueMeds = PreparatSirasi.Sirala(finalTable.AsEnumerable()
                 .Select(r => r.Field<string>("Dərman adı"))
-                .Distinct()
-                .OrderBy(m => m)
-                .ToList();
+                .Distinct());
 
             foreach (var med in uniqueMeds)
             {
@@ -2162,11 +2156,9 @@ namespace ExcelOxu
             foreach (var location in uniqueLocations)
                 pivotTable.Columns.Add(location, typeof(double));
 
-            var uniqueMeds = finalTable.AsEnumerable()
+            var uniqueMeds = PreparatSirasi.Sirala(finalTable.AsEnumerable()
                 .Select(r => r.Field<string>("Dərman adı"))
-                .Distinct()
-                .OrderBy(m => m)
-                .ToList();
+                .Distinct());
 
             foreach (var med in uniqueMeds)
             {
@@ -2351,7 +2343,7 @@ namespace ExcelOxu
                 newWs.Cell(1, i + 2).Value = allCities[i];
 
             int rowIndex = 2;
-            foreach (var mal in pivot.Keys.OrderBy(x => x))
+            foreach (var mal in PreparatSirasi.Sirala(pivot.Keys))
             {
                 newWs.Cell(rowIndex, 1).Value = mal;
 
